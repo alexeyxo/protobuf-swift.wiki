@@ -1,5 +1,3 @@
-##Custom Options
-
 ```protobuf
 enum AccessControl {
   InternalEntities = 0;
